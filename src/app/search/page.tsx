@@ -192,6 +192,7 @@ export default async function SearchPage({
                       {post.title}
                     </h2>
                     <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-zinc-400">{excerptFromPost(post)}</p>
+                    <p className="mt-4 text-xs text-zinc-600">{post.authorName || "Editorial"}</p>
                   </Link>
                 );
               })}
