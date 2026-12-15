@@ -64,13 +64,6 @@ export async function TaskListPageOverride(_: { task: TaskKey; category?: string
                     <span className="rounded-full bg-lime-400/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-lime-300">
                       {categoryLabel(post)}
                     </span>
-                    <time className="text-xs tabular-nums text-zinc-500">
-                      {new Date(post.publishedAt || Date.now()).toLocaleDateString('en-US', {
-                        month: 'short',
-                        day: 'numeric',
-                        year: 'numeric',
-                      })}
-                    </time>
                   </div>
                   <h2 className="mt-4 text-2xl font-black uppercase leading-tight tracking-tight text-white sm:text-3xl">
                     <Link href={`/archive/${post.slug}`} className="transition hover:text-lime-200">

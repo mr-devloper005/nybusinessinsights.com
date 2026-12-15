@@ -388,7 +388,6 @@ function EditorialHome({
               </span>
               <div>
                 <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-400">Desk &amp; date</p>
-                <p className="text-sm font-semibold text-white">{publishedLabel}</p>
                 <p className="text-xs text-zinc-400">{lead ? getPostCategoryLabel(lead) : 'Editorial'} · {SITE_CONFIG.name}</p>
               </div>
             </div>
@@ -494,13 +493,6 @@ function EditorialHome({
               <div className="mt-6 flex h-12 w-12 items-center justify-center rounded-full bg-lime-400 text-zinc-950">
                 <FileText className="h-5 w-5" />
               </div>
-              <p className="mt-4 text-lg font-semibold text-white">
-                {new Date(deskFeature.publishedAt || Date.now()).toLocaleDateString('en-US', {
-                  month: 'long',
-                  day: 'numeric',
-                  year: 'numeric',
-                })}
-              </p>
               <p className="mt-2 text-sm text-zinc-400">{getPostCategoryLabel(deskFeature)} · {deskFeature.authorName || 'Desk'}</p>
               <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-400">{deskFeature.summary || SITE_CONFIG.description}</p>
               <div className="mt-6 flex flex-wrap gap-3">
